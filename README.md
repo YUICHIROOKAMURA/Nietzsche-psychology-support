@@ -1,0 +1,2 @@
+# Nietzsche-psychology-support
+ニーチェ
